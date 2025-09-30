@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 15s #how frequently to scrape targets
+
+#Scrapping data Prometheus actually scrapes (pulls) these metrics so we can visualise them over time (time series data)
+scrape_configs:
+  - job_name: node-app
+    static_configs:
+      - targets: ['node-app:3000']
+    
+          
